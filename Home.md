@@ -1,1 +1,3 @@
-Welcome to the a0-webdrone-ruby wiki!
+A0 Webdrone is a simple but powerful way of scripting how you interact with a browser. It is based on Ruby and Selenium. This wiki will teach you how to use it.
+
+* [[Basics]] - Read first if you are new to A0 Webdrone.
