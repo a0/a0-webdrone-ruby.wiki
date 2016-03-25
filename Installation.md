@@ -5,7 +5,7 @@
 3. Start Command Prompt with Ruby, change destination to DevKit dir and then run:
     ```ruby dk.rb init``` and ````ruby dk.rb install``` 
 4. Install Webdrone ```gem install webdrone```
-5. Test installation, start Interactive Ruby
+5. Test installation, start Interactive Ruby ```irb```
 
 ```ruby
 require 'webdrone'
