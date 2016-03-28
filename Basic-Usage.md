@@ -51,7 +51,7 @@ TODO
 Config:
 
 ```ruby
-downloads = Dir.pwd + '/' + db.a0.conf.outdir + '/'
+print Dir.pwd + '/' + db.a0.conf.outdir + '/'
 ```
 
 Saving screenshots and downloaded files to a directory:
