@@ -13,6 +13,8 @@ a0.quit
 Webdrone.create timeout: 5 do |a0|
   a0.open.url       'http://www.google.com/'
 end
+# List of methods
+print "a0 list of methods: " + (a0.methods - Object.methods).to_s + "\n"
 ```
 
 Take a screenshot:
@@ -51,7 +53,11 @@ TODO
 Config:
 
 ```ruby
-print Dir.pwd + '/' + db.a0.conf.outdir + '/'
+puts Dir.pwd + '/' + a0.conf.outdir + '/'
+a0.conf.conf.error = :raise_report
+puts a0.conf.conf.error
+a0.conf.conf.error = :ignore
+puts a0.conf.conf.error
 ```
 
 Saving screenshots and downloaded files to a directory:
