@@ -29,3 +29,20 @@ a0.quit
 
 ## Linux
 
+## Raspberry Pi
+
+1. Install Dependency and Webdrone
+```
+$ sudo apt-get install ruby-full
+$ sudo apt-get install rubygems
+$ sudo apt-get install iceweasel
+$ sudo gem2.1 install webdrone
+```
+2. Test installation, start Interactive Ruby ```irb```
+
+```ruby
+require 'webdrone'
+a0 = Webdrone.create browser: :firefox, timeout: 5
+a0.open.url         'http://www.google.com/'
+a0.quit
+``` 
