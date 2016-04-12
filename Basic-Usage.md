@@ -2,6 +2,7 @@
 
 Create a browser:
 
+* By default webdrone uses Chrome
 ```ruby
 require 'webdrone'
 
@@ -16,6 +17,13 @@ end
 # List of methods
 print "a0 list of methods: " + (a0.methods - Object.methods).to_s + "\n"
 ```
+* Use Firefox
+```ruby
+require 'webdrone'
+a0 = Webdrone.create browser: :firefox, timeout: 5
+a0.open.url         'http://www.google.com/'
+a0.quit
+``` 
 
 Take a screenshot:
 
