@@ -1,29 +1,43 @@
-## Usage
+# Basic Usage
 
-Create a browser:
+Just `require 'webdrone'` and call `Webdrone.create` with a timeout parameter (required). Using the returned object (`a0` in the examples) you can open a url, fill forms, click HTML elements, etc.
 
-* By default webdrone uses Chrome
+For closing the browser, call `a0.quit`.
+
 ```ruby
 require 'webdrone'
 
 a0 = Webdrone.create timeout: 5
 a0.open.url         'http://www.google.com/'
+a0.form.set         'q', 'Servicios A0 SpA'
+a0.form.submit
+a0.wait.time         1
+a0.clic.on          'Maps'
+a0.wait.time         5
 a0.quit
-
-# or
-Webdrone.create timeout: 5 do |a0|
-  a0.open.url       'http://www.google.com/'
-end
-# List of methods
-print "a0 list of methods: " + (a0.methods - Object.methods).to_s + "\n"
 ```
-* Use Firefox
+
+If you want to make sure the browser is closed no matter what, pass a block of code to `Webdrone.create`:
+
 ```ruby
-require 'webdrone'
-a0 = Webdrone.create browser: :firefox, timeout: 5
-a0.open.url         'http://www.google.com/'
-a0.quit
-``` 
+Webdrone.create timeout: 5 do |a0|
+  a0.open.url         'http://www.google.com/'
+  a0.form.set         'q', 'Servicios A0 SpA'
+  a0.form.submit
+  a0.wait.time         1
+  a0.clic.on          'Maps'
+  a0.wait.time         5
+end
+```
+
+By default, Webdrone uses Firefox. To change the browser, use the `browser:` parameter:
+
+```ruby
+a0 = Webdrone.create timeout: 10, browser: :chrome
+```
+
+Current tested browsers are `:firefox`, `:safari`, `:ie` and `:chrome`.
+
 
 Take a screenshot:
 
