@@ -7,7 +7,7 @@ You can configure what does Webdrone when an error occurs, passing the `error:` 
 ```ruby
 a0 = Webdrone.create timeout: 5, error: :ignore
 a0.open.url          'http://webdrone.io'
-a0.clic.on           'Nonexistent'         # will timeout in 5 minutes, and ignore the item was not found
+a0.clic.on           'Nonexistent'         # will timeout in 5 seconds, and ignore the item was not found
 a0.clic.on           'Features'
 ```
 
@@ -40,7 +40,7 @@ Another options is to put a console whenever an error occurs. For this, set to `
 ```ruby
 a0 = Webdrone.create timeout: 5, developer: true
 a0.open.url          'http://webdrone.io'
-a0.clic.on           'Nonexistent'         # will timeout in 5 minutes, report the error (because the default es error: :raise_report) and ask you for a console
+a0.clic.on           'Nonexistent'         # will timeout in 5 seconds, report the error (because the default es error: :raise_report) and ask you for a console
 a0.clic.on           'Features'
 ```
 
