@@ -28,6 +28,11 @@ Webdrone.create timeout: 5 do |a0|
 end
 ```
 
+Using a block on `create` has the advantage that any exception will be handled by Webdrone.
+
+
+## Changing Browsers
+
 By default, Webdrone uses Firefox. To change the browser, use the `browser:` parameter:
 
 ```ruby
