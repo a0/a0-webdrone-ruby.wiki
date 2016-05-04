@@ -1,4 +1,4 @@
-Just `require 'webdrone'` and call `Webdrone.create` with a timeout parameter (required). Using the returned object you can open a URL, fill forms, click HTML elements, etc. We use `a0` as the name of this object, it is short and sweet.
+Just `require 'webdrone'` and call `Webdrone.create` with a `timeout:` parameter (required). Using the returned object you can open a URL, fill forms, click HTML elements, etc. We use `a0` as the name of this object, it is short and sweet.
 
 For closing the browser, call `a0.quit`.
 
