@@ -17,4 +17,4 @@ a0.open.url          'http://webdrone.io'
 a0.ctxt.with_config timeout: 1, error: :ignore do
   a0.clic.on         'Nonexistent'
 end
-```end
+```
