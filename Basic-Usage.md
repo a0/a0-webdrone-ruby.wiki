@@ -15,7 +15,7 @@ a0.wait.time         5
 a0.quit
 ```
 
-If you want to make sure the browser is closed no matter what, pass a block of code to `Webdrone.create`:
+If you want to make sure the browser is closed no matter what, pass a block of code to `Webdrone.create`.
 
 ```ruby
 Webdrone.create timeout: 5 do |a0|
@@ -28,7 +28,7 @@ Webdrone.create timeout: 5 do |a0|
 end
 ```
 
-Using a block on `create` has the advantage that any exception will be handled by Webdrone.
+Using a block on `create` has the advantage that any exception will be handled by Webdrone. See [[Error Handling]].
 
 
 ## Changing Browsers
