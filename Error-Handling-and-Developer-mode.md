@@ -5,7 +5,7 @@ You can configure what does Webdrone when an error occurs, passing the `error:` 
 3. `:ignore` will ignore any error.
 
 ```ruby
-a0 = Webdrone.create timeout: 5, error: ignore
+a0 = Webdrone.create timeout: 5, error: :ignore
 a0.open.url          'http://webdrone.io'
 a0.clic.on           'Nonexistent'         # will timeout in 5 minutes, and ignore the item was not found
 a0.clic.on           'Features'
@@ -59,3 +59,5 @@ Selenium::WebDriver::Error::TimeOutError: timed out after 1 seconds
 ============================== DEVELOPER CONSOLE  ==============================
 Enter stack index [5] or 'exit': 
 ```
+
+Don't use `developer: true` in production scripts or they will hang.
