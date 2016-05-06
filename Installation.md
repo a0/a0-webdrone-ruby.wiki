@@ -28,9 +28,24 @@ a0.quit
 ## Mac OSX
 
 ## Linux
+### Ubuntu 16.04
+1. Install Dependency and Webdrone
+```
+$ sudo apt-get install ruby-full rubygems-integration
+$ sudo apt-get install zlib1g-dev
+$ sudo gem install webdrone
+```
+2. Test installation, start Interactive Ruby ```irb```
+
+```ruby
+require 'webdrone'
+a0 = Webdrone.create browser: :firefox, timeout: 5
+a0.open.url         'http://www.google.com/'
+a0.quit
+``` 
 
 ## Raspberry Pi
-
+### Raspberry Pi 3
 1. Install Dependency and Webdrone
 ```
 $ sudo apt-get install ruby-full
