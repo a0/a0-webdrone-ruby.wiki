@@ -2,7 +2,7 @@ To use Webdrone in your computer, the following steps are required:
 
 1. Install Ruby 2.x or newer
 2. Install Webdrome gem
-3. Install Selenium browser drivers/extensions, otherwise it will work only with firefox
+3. Install browser drivers from selenium (optional).
 
 How to do those steps is described for your OS below. Once you are done, go and read [[Basic Usage]].
 
