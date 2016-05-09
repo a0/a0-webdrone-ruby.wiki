@@ -1,3 +1,9 @@
+To use Webdrone in your computer, the following steps are required:
+
+1. Install Ruby 2.x or newer
+2. Install Webdrome gem
+3. Install Selenium browser drivers/extensions, otherwise it will work only with firefox
+
 ## Windows
 
 1. Download and install Ruby 2.1.8 and from http://rubyinstaller.org/downloads/
@@ -9,7 +15,7 @@
 
 ```ruby
 require 'webdrone'
-a0 = Webdrone.create browser: :firefox, timeout: 5
+a0 = Webdrone.create timeout: 5
 a0.open.url         'http://www.google.com/'
 a0.quit
 ``` 
@@ -27,6 +33,32 @@ a0.quit
 
 ## Mac OSX
 
+I suggest to use RVM, so you don't mess up your system ruby installation.
+
+### RVM
+
+1. Install Homebrew from http://brew.sh if you haven't.
+
+2. Follow the instructions from http://rvm.io to install RVM & Ruby, but it should be:
+```bash
+$ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+$ \curl -sSL https://get.rvm.io | bash -s stable --ruby
+```
+
+3. Restart your Terminal app and install the webdrone gem:
+```bash
+$ gem install webdrone
+```
+
+4. Test installation, start Interactive Ruby ```irb```
+
+```ruby
+require 'webdrone'
+a0 = Webdrone.create timeout: 5
+a0.open.url         'http://www.google.com/'
+a0.quit
+``` 
+
 ## Linux
 ### Ubuntu 16.04
 1. Install Dependency and Webdrone
@@ -39,7 +71,7 @@ $ sudo gem install webdrone
 
 ```ruby
 require 'webdrone'
-a0 = Webdrone.create browser: :firefox, timeout: 5
+a0 = Webdrone.create timeout: 5
 a0.open.url         'http://www.google.com/'
 a0.quit
 ``` 
