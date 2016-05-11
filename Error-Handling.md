@@ -60,4 +60,4 @@ Selenium::WebDriver::Error::TimeOutError: timed out after 1 seconds
 Enter stack index [5] or 'exit': 
 ```
 
-Don't use `developer: true` in production scripts or they will hang.
+Remember to remove `developer: true` in production scripts ;-)
