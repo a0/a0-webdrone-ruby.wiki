@@ -1,3 +1,13 @@
+## Working with alert popups
+
+Just call `with_alert` method. It will automatically wait for the alert. Once it appears your code of block will be called, passing as parameter the selenium alert object. Call `accept` to accept, or `cancel`.
+
+```ruby
+a0.ctxt.with_alert do |alert|
+  alert.accept
+end
+```
+
 ## WIP: this section
 
 Creating tabs and switching iframes:
