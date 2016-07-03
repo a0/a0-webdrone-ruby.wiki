@@ -1,4 +1,4 @@
-<img src="http://webdrone.io/images/logo-a0-webdrone.png" with=256 height=170 align=left>
+<img src="http://webdrone.io/images/logo-a0-webdrone.png" with=256 height=170 align=right>
 
 # Welcome to Webdrone!
 
