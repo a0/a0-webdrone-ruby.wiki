@@ -13,7 +13,9 @@ How to do those steps is described for your OS below. Once you are done, go and 
 3. Start Command Prompt with Ruby, change destination to DevKit dir and then run:
     ```ruby dk.rb init``` and ````ruby dk.rb install``` 
 4. Install Webdrone ```gem install webdrone```
-5. Test installation, start Interactive Ruby ```irb```
+5. For (Firefox 48+) download Geckodriver from https://github.com/mozilla/geckodriver/releases
+6. Extract ```geckodriver.exe``` and copy on ...Ruby21\bin or some destination in PATH 
+7. Test installation, start Interactive Ruby ```irb```
 
 ```ruby
 require 'webdrone'
