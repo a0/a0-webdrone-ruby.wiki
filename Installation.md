@@ -1,7 +1,7 @@
 To use Webdrone in your computer, the following steps are required:
 
 1. Install Ruby 2.x or newer
-2. Install Webdrome gem
+2. Install Webdrone gem
 3. Install browser drivers from selenium (optional).
 
 How to do those steps is described for your OS below. Once you are done, go and read [[Basic Usage]].
@@ -12,10 +12,18 @@ How to do those steps is described for your OS below. Once you are done, go and 
 2. Download and extract DevKit for 2.0 and above from http://rubyinstaller.org/downloads/
 3. Start Command Prompt with Ruby, change destination to DevKit dir and then run:
     ```ruby dk.rb init``` and ````ruby dk.rb install``` 
-4. Install Webdrone ```gem install webdrone```
-5. For (Firefox 48+) download Geckodriver from https://github.com/mozilla/geckodriver/releases
-6. Extract ```geckodriver.exe``` and copy on ...Ruby21\bin or some destination in PATH 
-7. Test installation, start Interactive Ruby ```irb```
+4. Install Webdrone ```gem install webdrone  selenium-webdriver:2.53.4```
+5. Install (Firefox 46) https://ftp.mozilla.org/pub/firefox/releases/46.0/win32/en-US/
+
+### Unresolved problem with (Firefox 47+)
+
+1. Selenium WebDriver may cause Firefox to crash https://www.mozilla.org/en-US/firefox/47.0/releasenotes/
+2. For (Firefox 47+) download Geckodriver from https://github.com/mozilla/geckodriver/releases
+3. Extract ```geckodriver.exe``` and copy on ...Ruby21\bin or some destination in PATH 
+4. This change breaks compatibility with webdrone, the problem will be fixed in the future
+
+## Test installation
+Start Interactive Ruby ```irb```
 
 ```ruby
 require 'webdrone'
