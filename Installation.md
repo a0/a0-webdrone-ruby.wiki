@@ -73,12 +73,26 @@ a0.quit
 
 ## Linux
 ### Ubuntu 16.04
+
 1. Install Dependency and Webdrone
 ```
 $ sudo apt-get install ruby-full rubygems-integration
 $ sudo apt-get install zlib1g-dev
-$ sudo gem install webdrone
+$ sudo gem install webdrone selenium-webdriver:2.53.4
 ```
+### Unresolved problem with (Firefox 47+)
+Install (Firefox 45)
+```
+## Check version avalaible
+$ apt-cache madison firefox
+## Install specific version
+$ sudo apt-get install firefox=45.0.2\*
+## Hold version upgrade
+$ sudo apt-mark hold firefox
+## Check version hold
+$ dpkg --get-selections | grep "firefox"
+```
+
 2. Test installation, start Interactive Ruby ```irb```
 
 ```ruby
