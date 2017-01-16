@@ -8,18 +8,20 @@ How to do those steps is described for your OS below. Once you are done, go and 
 
 ## Windows
 
-1. Download and install Ruby 2.1.8 and from http://rubyinstaller.org/downloads/
+1. Download and install Ruby 2.2.6 and from http://rubyinstaller.org/downloads/
 2. Download and extract DevKit for 2.0 and above from http://rubyinstaller.org/downloads/
 3. Start Command Prompt with Ruby, change destination to DevKit dir and then run:
     ```ruby dk.rb init``` and ````ruby dk.rb install``` 
-4. Install Webdrone ```gem install webdrone  selenium-webdriver:2.53.4```
+4. Install Webdrone ```gem install webdrone```
 5. Install (Firefox 46) https://ftp.mozilla.org/pub/firefox/releases/46.0/win32/en-US/
+6. For (selenium-webdriver > 2.53.4) download Geckodriver from https://github.com/mozilla/geckodriver/releases
+7. Extract ```geckodriver.exe``` and copy on ...Ruby22\bin or some destination in PATH 
 
 ### Unresolved problem with (Firefox 47+)
 
 1. Selenium WebDriver may cause Firefox to crash https://www.mozilla.org/en-US/firefox/47.0/releasenotes/
 2. For (Firefox 47+) download Geckodriver from https://github.com/mozilla/geckodriver/releases
-3. Extract ```geckodriver.exe``` and copy on ...Ruby21\bin or some destination in PATH 
+3. Extract ```geckodriver.exe``` and copy on ...Ruby22\bin or some destination in PATH 
 4. This change breaks compatibility with webdrone, the problem will be fixed in the future
 
 ## Test installation
@@ -33,7 +35,7 @@ a0.quit
 ``` 
 ### Optional
 1. Download ChromeDriver from https://sites.google.com/a/chromium.org/chromedriver/
-2. Extract ```chromedriver.exe``` and copy on ...Ruby21\bin or some destination in PATH
+2. Extract ```chromedriver.exe``` and copy on ...Ruby22\bin or some destination in PATH
 3. Test ChromeDriver
 
 ```ruby
